@@ -124,7 +124,7 @@
     │       └── app.go
     │
     ├── migrations/                             # Database migration scripts
-    │   ├── 001_create_users_table.up.sql
+    │   ├── 001_create_users_table.up.sql       # Create table up
     │   └── 001_create_users_table.down.sql
     │
     ├── api/
