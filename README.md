@@ -125,7 +125,7 @@
     │
     ├── migrations/                             # Database migration scripts
     │   ├── 001_create_users_table.up.sql       # Sequance sql script up
-    │   └── 001_create_users_table.down.sql
+    │   └── 001_create_users_table.down.sql     # Sequance sql script down
     │
     ├── api/
     │   └── openapi.yaml
