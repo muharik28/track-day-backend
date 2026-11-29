@@ -94,7 +94,7 @@
     │   │   │   └── redis.go
     │   │   │
     │   │   ├── logger/             # Logging utilities
-    │   │   │   └── logger.go
+    │   │   │   └── logger.go       # Logging scripts
     │   │   │
     │   │   └── config/
     │   │       └── config.go
