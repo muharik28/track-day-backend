@@ -4,7 +4,7 @@
     │
     ├── openspec/
     │   ├── specs/
-    │   │   ├── authentication/
+    │   │   ├── authentication/     # Space detail
     │   │   │   └── spec.md
     │   │   │
     │   │   ├── user-management/
